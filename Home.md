@@ -24,9 +24,13 @@ Moreover, GRED maintains the aql(average queue length) value at a level on a rou
 Maintaining aql value at Taql level avoids increasing the router buffer size to be above the maxthreshold position, and therefore smaller number of packets is dropped.
 
 Week 1 - Read about Active Queue Management (AQM), Random Early Detection (RED), Gentle Random Early Detection (GRED).
+
          AQM - https://en.wikipedia.org/wiki/Active_queue_management 
+
          RED - http://www.mathcs.emory.edu/~cheung/Courses/558/Syllabus/Papers/RED.pdf (Random Early Detection Gateways for Congestion Avoidance - Sally Floyd and Van Jacobson)
+
          GRED - https://pdfs.semanticscholar.org/8bbe/bb4c3b8b2316cf48c2e95fe5c15e176a56df.pdf (Performance Investigations of Some Active Queue Management Techniques Using Simulation)
+
 
 Week 2 - Read about Data Plane Development Kit (DPDK). Downloaded and Installed DPDK. 
          
@@ -34,12 +38,19 @@ Week 2 - Read about Data Plane Development Kit (DPDK). Downloaded and Installed 
          Getting Started Guide for Linux - http://doc.dpdk.org/guides/linux_gsg/
          
 Week 3 - Run Hello World and l2fwd application in DPDK. Located RED library in dpdk.
+
          HELLO WORLD APPLICATION - https://doc.dpdk.org/guides/sample_app_ug/hello_world.html
+
          L2FWD APPLICATION - https://doc.dpdk.org/guides/sample_app_ug/l2_forward_real_virtual.html
+
          RED IN DPDK - https://doc.dpdk.org/api/rte__red_8h.html
 
-Week 4 - Tried running QoS Scheduler Sample Application. Got Error. Found out it is due to non availability of cores in                system.
+
+Week 4 - Tried running QoS Scheduler Sample Application. Got Error. Found out it is due to non availability of 
+         cores in system.
+
          https://doc.dpdk.org/guides/sample_app_ug/qos_scheduler.html
+
 
 Week 5 - Converted RED to GRED by modifying code at lib/librte_sched/rte_red.c and lib/librte_sched/rte_red.h
 
